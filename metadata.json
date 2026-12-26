@@ -1,0 +1,6 @@
+{
+  "name": "PipeStream AI",
+  "description": "Battery-optimized OLED dark-mode video and audio streaming PWA with zero embeds, SponsorBlock auto-skip, strict No-Shorts filtering, and a built-in AI video copilot.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
