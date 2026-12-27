@@ -1,4 +1,4 @@
-FROM node:20-slim
+FROM node:22-slim
 
 # Install Python 3, ffmpeg, and the latest standalone Linux yt-dlp binary
 RUN apt-get update && apt-get install -y --no-install-recommends \
